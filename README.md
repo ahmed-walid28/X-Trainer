@@ -195,13 +195,30 @@ lib/
 
 <div align="center">
 
-| Login | Home | Workout |
-|:-----:|:----:|:-------:|
-| 🔐 | 🏠 | 🏋️ |
+### 🚀 Onboarding & Authentication
+| Welcome | Login | Sign Up | Profile Setup |
+|:-------:|:-----:|:-------:|:-------------:|
+| <img src="screenshots/01_onboarding.jpg" width="180"/> | <img src="screenshots/02_login.jpg" width="180"/> | <img src="screenshots/03_signup.jpg" width="180"/> | <img src="screenshots/04_profile_setup.jpg" width="180"/> |
 
-| AI Detection | Meal Planner | Sleep Tracker |
+### 🏠 Main Features
+| Home Dashboard | Workout Tracker | Workout Details | Exercise Guide |
+|:--------------:|:---------------:|:---------------:|:--------------:|
+| <img src="screenshots/06_home.jpg" width="180"/> | <img src="screenshots/07_workout_tracker.jpg" width="180"/> | <img src="screenshots/08_workout_detail.jpg" width="180"/> | <img src="screenshots/09_exercise.jpg" width="180"/> |
+
+### 🤖 AI-Powered Workout
+| AI Exercise Detection | Real-time Pose Tracking |
+|:---------------------:|:-----------------------:|
+| <img src="screenshots/10_ai_workout.jpg" width="180"/> | <img src="screenshots/ai_detection/photo_6010377960331873162_y (2).jpg" width="180"/> |
+
+### 🍎 Nutrition & Sleep
+| Meal Planner | Meal Details | Sleep Tracker |
 |:------------:|:------------:|:-------------:|
-| 🤖 | 🍎 | 😴 |
+| <img src="screenshots/11_meal_planner.jpg" width="180"/> | <img src="screenshots/12_meal_detail.jpg" width="180"/> | <img src="screenshots/13_sleep_tracker.jpg" width="180"/> |
+
+### 👤 Profile & Progress
+| Profile | Progress Tracking |
+|:-------:|:-----------------:|
+| <img src="screenshots/14_profile.jpg" width="180"/> | <img src="screenshots/15_progress.jpg" width="180"/> |
 
 </div>
 
